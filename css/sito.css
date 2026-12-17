@@ -211,3 +211,17 @@ ul,ol{list-style:none}
  .js .rule,.js .home-hero .rule{transform:none;animation:none;transition:none}
 }
 .acad .big,.c-intro .big{font-size:clamp(2.6rem,6.4vw,6rem)}
+/* NiTiCasa animata */
+.shots .radar svg{display:block;width:100%;height:auto}
+.radar .an{fill:none;stroke:#D9C39B;stroke-opacity:.28;stroke-width:2;stroke-dasharray:7 9}
+.radar .sw{transform-origin:550px 457px;animation:giro 6s linear infinite}
+.radar .pt{fill:#F6F0E3;transform-box:fill-box;transform-origin:center;opacity:0;transform:scale(0)}
+.radar.in .pt{animation:spunta .6s var(--ease) forwards,pulsa 2.8s ease-in-out infinite;animation-delay:calc(.6s + var(--k)*.22s),calc(1.2s + var(--k)*.22s)}
+.radar .t1{font:700 22px 'Instrument Sans',sans-serif;fill:#13254A}
+.radar .t2{font:600 17px 'Instrument Sans',sans-serif;fill:#8E2A3A}
+.radar .cnt{font:500 22px 'JetBrains Mono',monospace;fill:#D9C39B;opacity:0;transition:opacity 1s 6s}
+.radar.in .cnt{opacity:.9}
+@keyframes giro{to{transform:rotate(-360deg)}}
+@keyframes spunta{0%{opacity:0;transform:scale(0)}70%{opacity:1;transform:scale(1.5)}100%{opacity:1;transform:scale(1)}}
+@keyframes pulsa{50%{filter:drop-shadow(0 0 7px #D9C39B)}}
+@media (prefers-reduced-motion:reduce){.radar .sw{animation:none}.radar .pt,.radar .cnt{opacity:1;transform:none;animation:none}}
