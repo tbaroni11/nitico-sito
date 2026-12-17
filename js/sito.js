@@ -51,6 +51,29 @@
     Array.prototype.forEach.call(video, function (e) { vv.observe(e); });
   }
 
+  // 5. Chi siamo: si passa da una persona all'altra (schede, frecce, tastiera, swipe)
+  var duo = document.querySelector('.duo');
+  if (duo) {
+    var pers = duo.querySelectorAll('.pers'), tab = duo.querySelectorAll('[role=tab]'), cur = 0, x0 = null;
+    var mostra = function (i) {
+      i = (i + pers.length) % pers.length;
+      if (i === cur) return;
+      pers[cur].classList.remove('on'); pers[cur].classList.add('esce');
+      var prima = pers[cur];
+      setTimeout(function () { prima.classList.remove('esce'); }, 900);
+      pers[i].classList.add('on');
+      tab[cur].setAttribute('aria-selected', 'false'); tab[i].setAttribute('aria-selected', 'true');
+      cur = i; duo.setAttribute('data-i', i);
+      duo.querySelector('.duo-n').textContent = '0' + (i + 1) + ' / 0' + pers.length;
+    };
+    Array.prototype.forEach.call(tab, function (b, i) { b.addEventListener('click', function () { mostra(i); }); });
+    duo.querySelector('.duo-p').addEventListener('click', function () { mostra(cur - 1); });
+    duo.querySelector('.duo-s').addEventListener('click', function () { mostra(cur + 1); });
+    duo.addEventListener('keydown', function (e) { if (e.key === 'ArrowRight') mostra(cur + 1); if (e.key === 'ArrowLeft') mostra(cur - 1); });
+    duo.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+    duo.addEventListener('touchend', function (e) { if (x0 === null) return; var d = e.changedTouches[0].clientX - x0; if (Math.abs(d) > 50) mostra(cur + (d < 0 ? 1 : -1)); x0 = null; });
+  }
+
   // 4. Menu: sfondo pieno quando si scorre
   var hd = document.querySelector('.hd');
   function scorri() { hd.classList.toggle('sc', window.scrollY > 40); }
