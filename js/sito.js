@@ -74,6 +74,27 @@
     duo.addEventListener('touchend', function (e) { if (x0 === null) return; var d = e.changedTouches[0].clientX - x0; if (Math.abs(d) > 50) mostra(cur + (d < 0 ? 1 : -1)); x0 = null; });
   }
 
+  // 6. Modulo contatti: oggetto precompilato dal link e invio senza lasciare la pagina
+  var mod = document.getElementById('modulo');
+  if (mod) {
+    var ogg = new URLSearchParams(location.search).get('oggetto');
+    if (ogg) mod.subject.value = ogg;
+    mod.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var esito = mod.querySelector('.esito'), btn = mod.querySelector('button');
+      if (!mod.checkValidity()) { esito.textContent = 'Compila i campi richiesti e spunta la casella della privacy.'; mod.reportValidity(); return; }
+      btn.disabled = true; esito.textContent = 'Invio in corso…';
+      fetch(mod.action, { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(mod) })
+        .then(function (r) { return r.json(); })
+        .then(function (j) {
+          if (!j.success) throw new Error();
+          mod.reset(); esito.textContent = 'Grazie, abbiamo ricevuto il tuo messaggio. Ti rispondiamo appena possibile all’indirizzo email che hai indicato.';
+        })
+        .catch(function () { esito.textContent = 'Non siamo riusciti a inviare il messaggio. Riprova tra poco oppure scrivici a info@nitico.it.'; })
+        .then(function () { btn.disabled = false; });
+    });
+  }
+
   // 4. Menu: sfondo pieno quando si scorre
   var hd = document.querySelector('.hd');
   function scorri() { hd.classList.toggle('sc', window.scrollY > 40); }

@@ -292,3 +292,24 @@ ul,ol{list-style:none}
 .hd nav a{white-space:nowrap}
 .duo{overflow:hidden}
 @media (max-width:520px){.hd{padding-left:16px;padding-right:16px}.hd-logo img{width:70px;height:auto}.hd nav a{padding:0 6px;font-size:10.5px;letter-spacing:.08em}.hd nav a::after{left:6px;right:6px}}
+/* Contatti e privacy */
+.ct{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(36px,6vw,96px);max-width:calc(var(--max) + var(--pad)*2);margin:auto;padding:clamp(130px,15vw,200px) var(--pad) clamp(80px,10vw,140px);align-items:start}
+.ct .big{font-size:clamp(2.6rem,6vw,5.4rem);margin-top:14px}
+.ct .lead{margin-top:clamp(20px,3vw,32px)}
+.modulo{display:grid;gap:22px}
+.riga2{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.f{display:grid;gap:8px}
+.f span{font:500 12px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--champ)}
+.f input,.f textarea{width:100%;background:transparent;border:0;border-bottom:1px solid rgba(217,195,155,.4);color:var(--crema);font:400 17px var(--sans);padding:10px 0;transition:border-color .4s}
+.f textarea{border:1px solid rgba(217,195,155,.4);padding:12px;resize:vertical}
+.f input:focus,.f textarea:focus{outline:0;border-color:var(--champ)}
+.consenso{display:flex;gap:12px;align-items:flex-start;font-size:15px;color:rgba(246,240,227,.85)}
+.consenso input{margin-top:5px;accent-color:var(--oro);width:18px;height:18px;flex:none}
+.modulo .btn{margin-top:6px;justify-self:start;background:none;cursor:pointer}
+.modulo .btn[disabled]{opacity:.5;cursor:wait}
+.esito{min-height:1.5em;color:var(--champ)}
+.nascosto{position:absolute;left:-9999px}
+.doc{max-width:760px;margin:auto;padding:clamp(130px,15vw,200px) var(--pad) clamp(80px,10vw,140px);color:var(--crema)}
+.doc h1{font-size:clamp(2.2rem,5vw,3.6rem);margin-bottom:24px}.doc h2{font:600 1.4rem var(--disp);margin:36px 0 10px;color:#fff}.doc h3{font:600 1.1rem var(--disp);margin:24px 0 8px}
+.doc p,.doc li{margin-bottom:12px}.doc ul{list-style:disc;padding-left:22px}
+@media (max-width:820px){.ct{grid-template-columns:1fr}.riga2{grid-template-columns:1fr}}
