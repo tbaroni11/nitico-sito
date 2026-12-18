@@ -1,0 +1,18 @@
+{
+  "name": "Preventivo lavori",
+  "short_name": "Preventivi",
+  "description": "Prepara preventivi per lavori di ristrutturazione.",
+  "lang": "it",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#0B1630",
+  "background_color": "#0B1630",
+  "icons": [
+    { "src": "icone/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icone/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icone/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

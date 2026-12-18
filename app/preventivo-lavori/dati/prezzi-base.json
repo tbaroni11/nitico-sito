@@ -1,0 +1,192 @@
+[
+  {
+    "lavoroId": "tinteggiatura",
+    "unita": "mq_casa",
+    "min": 1500,
+    "med": 2400,
+    "max": 4500,
+    "fonte": "Studio Madera https://studiomadera.it/news/73-costo-ristrutturazione-prezzo ; Money.it https://www.money.it/quanto-costa-pitturare-casa-al-mq-guida-ai-prezzi-2026",
+    "data": "2026-12-17",
+    "note": "Pareti e soffitti, fornitura e manodopera. Le fonti danno 5-15 euro per mq di parete (8 euro Studio Madera; 20-30 con stuccature). Convertito in mq di casa con fattore 3 (pareti+soffitti circa 3 volte la superficie calpestabile). IVA non specificata dalle fonti."
+  },
+  {
+    "lavoroId": "pavimenti",
+    "unita": "mq",
+    "min": 3000,
+    "med": 5500,
+    "max": 10000,
+    "fonte": "Cronoshare https://www.cronoshare.it/quanto-costa/cambiare-pavimento-casa ; Studio Madera https://studiomadera.it/news/73-costo-ristrutturazione-prezzo ; Studio Madera gres https://studiomadera.it/news/263-gres-porcellanato",
+    "data": "2026-12-17",
+    "note": "Fornitura e posa di nuovo pavimento (gres base 22-45 euro/mq; fino a 120 euro/mq con materiali pregiati). ESCLUSA la rimozione del vecchio pavimento (7-20 euro/mq) e il massetto. IVA non specificata (gres: prezzi spesso + IVA)."
+  },
+  {
+    "lavoroId": "infissi",
+    "unita": "pezzo",
+    "min": 45000,
+    "med": 80000,
+    "max": 140000,
+    "fonte": "Studio Madera https://studiomadera.it/news/179-finestre ; Arredamento.it https://www.arredamento.it/sostituzione-finestre ; Cronoshare https://www.cronoshare.it/quanto-costa/cambiare-finestre-casa",
+    "data": "2026-12-17",
+    "note": "Per finestra standard circa 100x140 cm in PVC: fornitura 250-700 euro + posa 80-200 euro + smaltimento vecchio infisso 30-50 euro. Alluminio e legno costano di piu (fascia max). Fonti: 400-600 euro/mq fornitura e posa. IVA 10% su manodopera, 22% su parte del bene: le fonti non la includono chiaramente."
+  },
+  {
+    "lavoroId": "caldaia",
+    "unita": "a_corpo",
+    "min": 120000,
+    "med": 190000,
+    "max": 280000,
+    "fonte": "Comparasemplice https://www.comparasemplice.it/informazioni/come-risparmiare/sostituzione-caldaia-costi-incentivi-e-come-scegliere-il-nuovo-modello ; Altroconsumo https://www.altroconsumo.it/casa-energia/caldaie-condensazione/consigli/installazione-caldaia ; Studio Madera https://studiomadera.it/news/73-costo-ristrutturazione-prezzo",
+    "data": "2026-12-17",
+    "note": "Sostituzione con caldaia murale a condensazione 24 kW, fornitura e installazione standard (attacchi esistenti). Apparecchio 700-2200 euro + posa 400-800 euro; Studio Madera 1500-2000 euro. Esclusi spostamenti, canna fumaria nuova, termoregolazione evoluta. IVA non specificata."
+  },
+  {
+    "lavoroId": "impianto_elettrico",
+    "unita": "mq_casa",
+    "min": 4000,
+    "med": 6500,
+    "max": 10000,
+    "fonte": "Studio Madera https://studiomadera.it/news/156-impianto-elettrico ; Studio Madera https://studiomadera.it/news/73-costo-ristrutturazione-prezzo ; QuiFinanza https://quifinanza.it/info-utili/costo-impianto-elettrico-prezzi-rifacimento/668922/ ; Cronoshare https://www.cronoshare.it/quanto-costa/ristrutturazione-impianto-elettrico-casa",
+    "data": "2026-12-17",
+    "note": "Rifacimento completo a norma con quadro e certificazione, fornitura e posa. Fonti: 25-100 euro/mq (Studio Madera 70 euro/mq; 50-100 euro/mq per il 2026); alternativa per punto luce 25-80 euro. Esclusi opere murarie pesanti e domotica. IVA non specificata."
+  },
+  {
+    "lavoroId": "impianto_idraulico",
+    "unita": "a_corpo",
+    "min": 150000,
+    "med": 300000,
+    "max": 500000,
+    "fonte": "Cronoshare https://www.cronoshare.it/quanto-costa/idraulico ; Ediltecnico https://ediltecnico.it/rifare-impianto-idraulico/ ; Edilizia.com https://www.edilizia.com/guide/quanto-costa-ristrutturare-bagno-lavori-prezzi-preventivo-imprevisti/",
+    "data": "2026-12-17",
+    "note": "Rifacimento impianto idrico-sanitario di un appartamento con 1 bagno e 1 cucina (carico e scarico, non riscaldamento). Fonti: 800-5000 euro; 1800-4000 euro per intera abitazione; 180-220 euro per punto acqua. Esclusi sanitari, piastrelle e opere murarie. Con piu bagni usare la fascia alta. IVA non specificata."
+  },
+  {
+    "lavoroId": "ristrutturazione_bagno",
+    "unita": "bagno",
+    "min": 600000,
+    "med": 1100000,
+    "max": 1700000,
+    "fonte": "Edilizia.com https://www.edilizia.com/guide/quanto-costa-ristrutturare-bagno-lavori-prezzi-preventivo-imprevisti/ ; Money.it https://www.money.it/quanto-costa-rifare-un-bagno-i-costi-della-ristrutturazione ; Studio Madera https://studiomadera.it/news/152-rifacimentobagno ; Wikicasa https://www.wikicasa.it/news/?p=25781",
+    "data": "2026-12-17",
+    "note": "Bagno di 4-6 mq rifatto completo: demolizioni, impianti, massetto, piastrelle, sanitari e rubinetteria di fascia media. Edilizia.com 2026: 8000-17000 euro (11000-20000 se cambia la disposizione); Wikicasa 10000-15000; 800-1200 euro/mq. Esclusi colonne condominiali e difetti nascosti. IVA non specificata."
+  },
+  {
+    "lavoroId": "rimozione_pavimenti",
+    "unita": "mq",
+    "min": 800,
+    "med": 1300,
+    "max": 2000,
+    "fonte": "Cronoshare https://www.cronoshare.it/quanto-costa/cambiare-pavimento-casa ; Studio Madera https://studiomadera.it/news/73-costo-ristrutturazione-prezzo",
+    "data": "2026-12-17",
+    "note": "7 euro moquette, 10-13 piastrelle, 20 marmo; smaltimento escluso. IVA non specificata."
+  },
+  {
+    "lavoroId": "porte_interne",
+    "unita": "pezzo",
+    "min": 25000,
+    "med": 40000,
+    "max": 100000,
+    "fonte": "Cronoshare https://www.cronoshare.it/quanto-costa/cambiare-porte-interne-casa ; Studio Madera https://studiomadera.it/news/2-porte",
+    "data": "2026-12-17",
+    "note": "Tamburata 300-420 euro posata; laccate/pregio fino a 1000. IVA non specificata."
+  },
+  {
+    "lavoroId": "cucina_opere",
+    "unita": "a_corpo",
+    "min": 200000,
+    "med": 400000,
+    "max": 700000,
+    "fonte": "Idealista https://www.idealista.it/news/node/180465 ; Cronoshare https://www.cronoshare.it/blog/prezzo-per-ristrutturare-cucina/ ; Cosedicasa https://www.cosedicasa.com/esperto-risponde/progetto-ristrutturazione-costi-spostare-cucina-stanza-inpiu-cabina-armadio-41836",
+    "data": "2026-12-17",
+    "note": "Impianti 1000-3000 euro + rivestimenti e assistenza muraria, senza mobili. VOCE DEBOLE. IVA non specificata."
+  },
+  {
+    "lavoroId": "climatizzazione",
+    "unita": "pezzo",
+    "min": 60000,
+    "med": 90000,
+    "max": 150000,
+    "fonte": "Selectra https://selectra.net/energia/attualita/installare-climatizzatore-fisso-prezzo-posa-tempi-condominio ; Sostariffe https://www.sostariffe.it/energia-elettrica-gas/faq/quanto-costa-installare-un-condizionatore ; Studio Madera https://studiomadera.it/news/73-costo-ristrutturazione-prezzo",
+    "data": "2026-12-17",
+    "note": "Per unita interna installata; monosplit 700-1500, dual 1200-2500 euro. IVA non specificata."
+  },
+  {
+    "lavoroId": "demolizione_tramezzi",
+    "unita": "mq",
+    "min": 1500,
+    "med": 2500,
+    "max": 4000,
+    "fonte": "Studio Madera https://studiomadera.it/news/102-tramezzo-demolizione ; Cronoshare https://www.cronoshare.it/quanto-costa/demolire-parete",
+    "data": "2026-12-17",
+    "note": "15 euro/mq senza smaltimento; 20-40 con smaltimento. IVA non specificata."
+  },
+  {
+    "lavoroId": "cartongesso",
+    "unita": "mq",
+    "min": 3000,
+    "med": 5000,
+    "max": 8500,
+    "fonte": "Studio Madera https://studiomadera.it/news/571-cartongesso-costo ; Idealista https://www.idealista.it/news/node/184478 ; Wikicasa https://www.wikicasa.it/news/?p=25607",
+    "data": "2026-12-17",
+    "note": "Parete semplice 35-60; doppia lastra/isolata 60-85; REI fino a 150 euro/mq. IVA non specificata."
+  },
+  {
+    "lavoroId": "intonaci",
+    "unita": "mq",
+    "min": 1500,
+    "med": 2500,
+    "max": 4500,
+    "fonte": "Cronoshare https://www.cronoshare.it/quanto-costa/intonacatore ; Prezzario FVG 2025 https://www.regione.fvg.it/rafvg/cms/RAFVG/infrastrutture-lavori-pubblici/lavori-pubblici/prezzario-2025/?cod=41.1.PQ1",
+    "data": "2026-12-17",
+    "note": "10-30 euro/mq media 20; prezzario FVG interni circa 45; esclusa demolizione. IVA non specificata."
+  },
+  {
+    "lavoroId": "cappotto",
+    "unita": "mq",
+    "min": 5500,
+    "med": 9500,
+    "max": 15000,
+    "fonte": "Studio Madera https://studiomadera.it/news/155-cappotto-termico ; Facile.it https://www.facile.it/energia-luce-gas/guida/cappotto-termico-interno-o-esterno.html",
+    "data": "2026-12-17",
+    "note": "Ponteggio a parte 10-15 euro/mq; in condominio serve delibera. IVA non specificata."
+  },
+  {
+    "lavoroId": "massetto",
+    "unita": "mq",
+    "min": 1800,
+    "med": 2700,
+    "max": 4500,
+    "fonte": "Edilizia.com https://www.edilizia.com/guide/massetto-sottofondo-differenze-spessori-asciugatura-costi/ ; Studio Madera https://studiomadera.it/news/153-riscaldamentopavimento ; Money.it https://www.money.it/quanto-costa-ristrutturare-casa-bonus-tempi",
+    "data": "2026-12-17",
+    "note": "Dipende dallo spessore (5-8 cm). VOCE DEBOLE. IVA non specificata."
+  },
+  {
+    "lavoroId": "smaltimento_macerie",
+    "unita": "a_corpo",
+    "min": 30000,
+    "med": 70000,
+    "max": 150000,
+    "fonte": "Areasosta https://areasosta.com/faq/quanto-costa-un-cassone-di-macerie ; Studio Madera https://studiomadera.it/news/73-costo-ristrutturazione-prezzo",
+    "data": "2026-12-17",
+    "note": "Cassone 190 + 20-65 euro/mc; appartamento 5-20 mc. IVA non specificata."
+  },
+  {
+    "lavoroId": "pratica_cila",
+    "unita": "a_corpo",
+    "min": 40000,
+    "med": 90000,
+    "max": 150000,
+    "fonte": "Studio Madera https://studiomadera.it/news/124-parcella ; PMI.it https://www.pmi.it/impresa/normativa/323026/cila-quanto-costa.html",
+    "data": "2026-12-17",
+    "note": "Escluse marche e diritti comunali; catasto a parte (circa 500 euro). IVA non specificata."
+  },
+  {
+    "lavoroId": "direzione_lavori",
+    "unita": "a_corpo",
+    "min": 80000,
+    "med": 200000,
+    "max": 500000,
+    "fonte": "Studio Madera https://studiomadera.it/news/129-direzionelavoriristrutturazioni ; Studio Madera https://studiomadera.it/news/73-costo-ristrutturazione-prezzo",
+    "data": "2026-12-17",
+    "note": "Di solito 3-8% dei lavori: a corpo e una forzatura. VOCE DEBOLE. IVA non specificata."
+  }
+]
