@@ -159,7 +159,9 @@ ul,ol{list-style:none}
 /* logo Academy (corsi e anteprima in home) */
 .c-intro,.acad-in{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:center}
 .acad-in{width:100%;max-width:calc(var(--max) + var(--pad)*2);margin:auto}
-.logo-acad{overflow:hidden}
+.logo-acad{overflow:hidden;position:relative}
+.corso-pic{position:relative}
+.logo-acad video,.corso-pic video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;max-width:none}
 .logo-acad img{width:100%;height:auto;aspect-ratio:720/532}
 /* locandine dei corsi */
 .loc{display:grid;gap:clamp(28px,4vw,56px) clamp(16px,2.4vw,32px)}
