@@ -1,6 +1,6 @@
 // Accesso e iscrizione del consulente. R49: per iscriversi servono la spunta di abilitazione e quella delle condizioni d'uso.
 import { D } from "./servizi.js";
-import { el, riempi, campo, spunta, pulsante, messaggio, testoErrore, logoUrl } from "./componenti.js";
+import { el, riempi, campo, spunta, pulsante, messaggio, testoErrore, logoUrl, marchioApp } from "./componenti.js";
 import { T } from "./testi.js";
 import { telefonoValido } from "../moduli/validazione.js";
 import { pulisci } from "../moduli/testo.js";
@@ -80,7 +80,7 @@ export async function schermata(ctx) {
   const nodo = el("main", { class: "accesso notte" },
     el("div", { class: "accesso-dentro" },
       el("img", { class: "accesso-logo", src: logoUrl, alt: "NiTico" }),
-      el("h1", {}, A.titolo, " ", el("em", {}, T.app)),
+      el("h1", {}, A.titolo, " ", marchioApp()),
       pannello,
       el("nav", { class: "accesso-link", "aria-label": "Informazioni" }, // C9: sotto il pannello
         el("a", { href: T.piede.privacy[1], target: "_blank", rel: "noopener" }, A.linkPrivacy),

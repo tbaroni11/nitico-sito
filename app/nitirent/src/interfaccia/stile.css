@@ -280,6 +280,11 @@ body.pagina-notte{background:var(--notte);padding-bottom:0}
 .accesso-logo{display:block;height:32px;width:auto;margin-bottom:28px}
 .accesso h1{margin-top:0;margin-bottom:24px}
 .accesso h1 em{color:var(--champ)}
+/* marchio NitiRent (colori del logo NiTico; Rent sul chiaro = testo) */
+.marchio{font-weight:700;font-style:normal;letter-spacing:-.025em;text-transform:none;white-space:nowrap}
+.m-ni{color:#FF3D52}.m-ti{color:#3D9BFF}.m-rent{color:#fff}.marchio.chiaro .m-rent{color:var(--testo)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.testata .marchio{font-size:20px;line-height:24px}
 .pannello{background:var(--blu);border:1px solid rgba(217,195,155,.28);padding:24px 20px;color:var(--crema)}
 .pannello .campo>span,.pannello .etichetta{color:var(--champ)}
 .pannello .aiuto{color:var(--su-notte)}

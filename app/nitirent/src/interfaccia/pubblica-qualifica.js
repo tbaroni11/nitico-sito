@@ -2,7 +2,7 @@
 // Nessuna regola qui: costi da calcoli.js, domande e controllo dei dati da modulo-qualifica.js, informativa da informativa.js, messaggio da messaggi.js.
 // MAI mostrare: quota del proprietario, soglie del consulente, dati di altri candidati (R30).
 import { D } from "./servizi.js";
-import { el, riempi, campo, spunta, pulsante, messaggio, riquadroCosti, sezione, piede, icona, logoUrl, testoErrore } from "./componenti.js";
+import { el, riempi, campo, spunta, pulsante, messaggio, riquadroCosti, sezione, piede, icona, logoUrl, testoErrore, marchioApp } from "./componenti.js";
 import { T } from "./testi.js";
 import { dueTempi } from "./forma.js";
 import { costiIndicativi } from "../moduli/calcoli.js";
@@ -42,7 +42,7 @@ export async function schermata(ctx) {
   const [prima, em] = dueTempi(c.nome);
   const cifre = [[P.canone, euro(c.canoneCent)], [P.contratto, c.tipoContratto]].filter(([, v]) => v);
   const apertura = el("div", { class: "apertura notte" },
-    el("header", { class: "testata" }, el("img", { src: logoUrl, alt: "NiTico" }), el("span", { class: "et" }, T.app)),
+    el("header", { class: "testata" }, el("img", { src: logoUrl, alt: "NiTico" }), marchioApp()),
     el("div", { class: "dentro" },
       el("div", { class: "cornice" }, foti.length ? el("img", { class: "foto", src: foti[0].url, alt: foti[0].alt }) : el("div", { class: "foto-manca", role: "img", "aria-label": P.fotoAlt(c.nome) }, el("i"))),
       el("div", { class: "ap" }, el("div", { class: "occhiello" }, P.occhiello), el("h1", {}, prima, em ? " " : "", em ? el("em", {}, em) : null),

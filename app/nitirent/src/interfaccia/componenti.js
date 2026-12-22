@@ -99,6 +99,13 @@ export function sezione(numero, [prima, em], ...figli) {
   return el("section", { class: "sez" }, numero == null ? null : el("span", { class: "n" }, String(numero).padStart(2, "0")), el("h2", {}, prima, spazio, el("em", {}, em)), figli);
 }
 
+// Marchio NitiRent come il logo NiTico: Ni rosso, ti blu, Rent bianco (sul chiaro: colore del testo, classe "chiaro"). Letto una volta sola dagli screen reader.
+export function marchioApp({ chiaro = false } = {}) {
+  return el("span", { class: chiaro ? "marchio chiaro" : "marchio" },
+    el("span", { class: "sr" }, T.app),
+    el("span", { "aria-hidden": "true" }, el("span", { class: "m-ni" }, "Ni"), el("span", { class: "m-ti" }, "ti"), el("span", { class: "m-rent" }, "Rent")));
+}
+
 export function testata(voci = []) {
   return el("header", { class: "testata" }, el("a", { href: "#/", class: "logo", "aria-label": "NiTico, torna alle tue case" }, el("img", { src: LOGO, alt: "" })),
     voci.length ? el("nav", { "aria-label": "Menu" }, voci.map((v) => el("a", { href: v.href || "#", onclick: v.onclick ? (e) => { e.preventDefault(); v.onclick(); } : null }, v.testo))) : null);
