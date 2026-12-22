@@ -1,0 +1,30 @@
+@font-face{font-family:'Bricolage Grotesque';font-weight:200 800;font-display:swap;src:url(../src/fonts/Bricolage.woff2) format('woff2')}
+@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:300 700;font-display:swap;src:url(../src/fonts/Cormorant-italic.woff2) format('woff2')}
+:root{--oro:#B08D57;--notte:#0B1630;--blu:#13254A;--champ:#D9C39B;--oro-t:#7A5E2E;--crema:#F6F0E3;--att:#55607A;--filetto:rgba(19,37,74,.25);--f:'Bricolage Grotesque',system-ui,'Segoe UI',sans-serif;--fc:'Cormorant Garamond',Georgia,serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;font:400 16px/26px var(--f);color:var(--blu);background:var(--crema);overflow-wrap:anywhere;font-variant-numeric:tabular-nums lining-nums}
+img,table{max-width:100%}
+.testata{background:var(--notte);height:64px;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 20px;border-bottom:1px solid rgba(217,195,155,.22)}
+.testata img{height:26px;width:auto;display:block}
+.testata a{color:var(--champ);font-weight:500;min-height:48px;display:inline-flex;align-items:center}
+main{max-width:720px;margin:0 auto;padding:24px 20px 64px}
+h1{font:700 36px/39px var(--f);letter-spacing:-.025em;margin:24px 0 0}
+h2{font:700 26px/30px var(--f);letter-spacing:-.02em;margin:40px 0 0;padding-top:20px;border-top:1px solid var(--filetto)}
+hr + h2{border-top:0;padding-top:0;margin-top:0} /* C20: un solo filetto */
+h3{font:600 21px/28px var(--f);margin:28px 0 0}
+h4{font:600 13px/16px var(--f);letter-spacing:.16em;text-transform:uppercase;color:var(--oro-t);margin:24px 0 0}
+p,li{margin:12px 0 0}
+ul,ol{padding-left:24px;margin:0}
+a{color:var(--blu)}
+:focus-visible{outline:2px solid var(--blu);outline-offset:2px}
+hr{border:0;border-top:1px solid var(--filetto);margin:32px 0}
+.bozza{background:#fff;border-left:4px solid var(--oro-t);padding:12px 16px;font-weight:600;color:var(--oro-t)}
+table{width:100%;border-collapse:collapse;background:#fff;margin-top:16px}
+th,td{border:1px solid var(--filetto);padding:8px;text-align:left;vertical-align:top}
+th{font:600 13px/16px var(--f);letter-spacing:.16em;text-transform:uppercase;color:var(--oro-t)}
+code{background:#fff;padding:0 4px}
+@media (min-width:768px){h1{font-size:48px;line-height:52px}h2{font-size:30px;line-height:34px}.testata{padding:0 max(20px,calc((100% - 720px)/2 + 20px))}}
+.piede{margin-top:64px;border-top:1px solid var(--filetto);padding-top:16px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 16px}
+.piede a{display:inline-flex;align-items:center;min-height:48px;font-size:14px;color:var(--att)}
+.piede .firma{font:600 13px/1 var(--f);letter-spacing:.16em;color:var(--blu)}
+.piede .firma i{display:inline-block;width:7px;height:7px;background:var(--oro);transform:rotate(45deg);margin-right:8px;vertical-align:1px}
