@@ -167,12 +167,12 @@ export async function schermata(ctx) {
 
   function conferma(datiPuliti) {
     const wa = linkWa(datiPuliti);
-    const [a, b] = P.inviata;
+    const [a, b] = wa ? P.inviataWaTitolo : P.inviata; // con WhatsApp il messaggio e l'ultimo passo della candidatura
     riempi(radice, el("main", { class: "accesso notte" }, el("div", { class: "accesso-dentro" },
       el("img", { class: "accesso-logo", src: logoUrl, alt: "NiTico" }), el("h1", {}, a, " ", el("em", {}, b)),
       el("p", {}, wa ? P.inviataTesto : P.inviataSenzaWa),
       wa ? el("div", { class: "invio" }, pulsante(P.apriWa, { href: wa, esterno: true, icona: icona("whatsapp"), classe: "wa-conferma" })) : null,
-      el("p", { class: "aiuto" }, P.inviataFine)))); // uscita chiara; il modulo non c'e piu, quindi niente doppio invio
+      el("p", { class: "aiuto" }, wa ? P.inviataWaFine : P.inviataFine)))); // uscita chiara; il modulo non c'e piu, quindi niente doppio invio
     document.body.className = "pagina-notte";
     window.scrollTo(0, 0);
   }

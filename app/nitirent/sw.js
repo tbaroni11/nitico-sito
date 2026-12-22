@@ -1,7 +1,7 @@
 // Service worker: mette in cache SOLO i file statici dell'app, cosi si apre anche senza rete.
 // Mai Supabase, mai altri domini, mai richieste che non siano GET: dati dei candidati e risposte dell'archivio non passano da qui.
 // Alza BUILD a ogni modifica dei file (la prova test/pwa.prova.mjs controlla che il nome della cache lo contenga).
-const BUILD = 34;
+const BUILD = 36;
 const CACHE = `affitti-${BUILD}`;
 const FILE = [
   "index.html", "manifest.webmanifest", // niente "./" (la pagina iniziale entra in cache alla prima apertura); niente src/dati/prova.js (dati finti, solo per le prove)
