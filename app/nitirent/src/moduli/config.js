@@ -18,3 +18,6 @@ export const IVA_AMMESSE_BP = Object.freeze([2200, 0]); // R36
 export const PAGAMENTI_ATTIVI = false; // R33: nessun pagamento senza il si di Tiziano
 
 export const INFORMATIVA_BOZZA = true; // R31: resta true finche un professionista non rivede il testo (punto fermo 3)
+
+// Servizio di anteprima (foto e prezzo) per i link condivisi. Vuoto = si condivide il link diretto.
+export const ANTEPRIMA_BASE = "https://nitirent-nitico.netlify.app";

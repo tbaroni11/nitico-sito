@@ -210,6 +210,9 @@ button:disabled{opacity:.6;cursor:wait}
 .vuoto{margin-top:32px}.vuoto .pulsante{margin-top:16px}
 .riga-azioni{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px}
 .in-apertura{margin-top:24px}
+.condividi-righe{display:flex;flex-direction:column;gap:12px;margin-top:12px}
+.condividi-righe .condividi{display:flex;align-items:center;justify-content:center;width:100%;text-decoration:none;font-size:16px}
+@media (min-width:640px){.condividi-righe{flex-direction:row;flex-wrap:wrap}.condividi-righe .condividi{width:auto}}
 .pillola-riga{margin-top:16px}
 .pill-fissa{display:inline-block;background:rgba(11,22,48,.86);color:#fff;border:1.5px solid var(--rosso);border-radius:99px;font:600 16px/1 var(--f);letter-spacing:.16em;text-transform:uppercase;padding:8px 16px}
 .banner+.banner{margin-top:12px}

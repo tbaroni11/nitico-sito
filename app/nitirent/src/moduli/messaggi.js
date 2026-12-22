@@ -2,6 +2,7 @@
 // Testo non costruibile (casa o link mancanti) = "" : l'interfaccia nasconde il pulsante.
 import { pulisci, taglia, soloCifre } from "./testo.js";
 import { euro } from "./formattazione.js";
+import { ANTEPRIMA_BASE } from "./config.js";
 
 const WA_MAX = 1500;
 const leggi = (o, k) => { try { return o?.[k]; } catch { return undefined; } };
@@ -85,3 +86,16 @@ export function linkPubblico(base, token) {
   if (!linkOk(b)) throw new Error("Indirizzo di base non valido");
   return `${b}/#/q/${token}`;
 }
+
+// Link da condividere sui social: passa dal servizio di anteprima. Con ANTEPRIMA_BASE vuoto torna il link diretto (serve base).
+export function linkCondivisione(token, base = "", anteprima = ANTEPRIMA_BASE) {
+  if (typeof token !== "string" || !/^[0-9a-f]{32,}$/.test(token)) throw new Error("Token non valido");
+  if (!anteprima) return linkPubblico(base, token);
+  const b = pulisci(anteprima).replace(/\/+$/, "");
+  if (!linkOk(b)) throw new Error("Indirizzo di anteprima non valido");
+  return `${b}/c/${token}`;
+}
+
+// Solo testo e link veri (http/https): altrimenti "" e il pulsante non si crea.
+export const linkWhatsAppCondivisione = (testo, link) => (typeof testo === "string" && linkOk(link) ? `https://wa.me/?text=${encodeURIComponent(testo.includes(link) ? testo : `${testo}\n${link}`)}` : "");
+export const linkFacebook = (link) => (linkOk(link) ? `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(link)}` : "");

@@ -2,7 +2,7 @@
 import { D, provaAmmessa } from "./servizi.js";
 import { el, riempi, sezione, campo, pulsante, copia, avviso, messaggio, testoErrore } from "./componenti.js";
 import { T } from "./testi.js";
-import { linkPubblico, testoPrimaRisposta, testoSocial } from "../moduli/messaggi.js";
+import { linkPubblico, linkCondivisione, linkWhatsAppCondivisione, linkFacebook, testoPrimaRisposta, testoSocial } from "../moduli/messaggi.js";
 import { scadenzaCasa, scadenzaScelto, prorogaValida, dataIt } from "../moduli/conservazione.js";
 
 // Indirizzo della pagina, senza #... e senza index.html: es. https://nitico.it/app/nitirent
@@ -35,6 +35,26 @@ function bloccoTesto(titolo, testo, avvisoTesto) {
     pulsante(T.link.copiaTesto, { tipo: "sec", onclick: async () => { const ok = await copia(testo); avviso(esito, ok ? "ok" : "err", ok ? T.link.copiato : T.link.nonCopiato, 3000); } }), esito);
 }
 
+// Blocco "Condividi": link con anteprima (foto e prezzo) per WhatsApp e social. Senza link di condivisione il blocco sparisce.
+function bloccoCondividi(casa) {
+  let url;
+  try { url = linkCondivisione(casa.token, base()); } catch { return null; }
+  const testo = testoSocial({ casa, link: url });
+  const esterno = (t, href) => { if (!href) return null; const a = pulisci2(pulsante(t, { tipo: "sec", href, esterno: true, classe: "condividi" })); return a; };
+  const esito = el("div", { "aria-live": "polite" });
+  const altro = typeof navigator.share === "function"
+    ? pulsante(T.link.altro, { tipo: "sec", classe: "condividi", onclick: async () => { try { await navigator.share({ title: casa.nome, text: testo ? testo.split(url)[0].trim() : "", url }); } catch { /* annullato dall'utente */ } } })
+    : null;
+  return el("div", { class: "condividi-blocco" }, el("h3", { class: "sotto-titolo" }, T.link.condividi),
+    el("div", { class: "condividi-righe" },
+      esterno(T.link.whatsapp, linkWhatsAppCondivisione(testo || casa.nome || "", url)),
+      esterno(T.link.facebook, linkFacebook(url)),
+      altro,
+      pulsante(T.link.copiaCondivisione, { tipo: "sec", classe: "condividi", onclick: async () => { const ok = await copia(url); avviso(esito, ok ? "ok" : "err", ok ? T.link.copiato : T.link.nonCopiato, 3000); } })),
+    esito, el("p", { class: "aiuto" }, T.link.aiutoSocial));
+}
+const pulisci2 = (a) => { a.setAttribute("rel", "noopener noreferrer"); return a; }; // anche noreferrer: il sito di destinazione non vede da dove arrivi
+
 // casa = casa dei moduli (con token). Senza token (casa nuova) la sezione non si crea.
 export function sezioneLink(numero, casa) {
   if (!casa || !casa.token) return null;
@@ -50,6 +70,7 @@ export function sezioneLink(numero, casa) {
     campoLink,
     el("div", { class: "riga-azioni" }, pulsante(T.link.copia, { tipo: "sec", onclick: async () => { const ok = await copia(link); avviso(esito, ok ? "ok" : "err", ok ? T.link.copiato : T.link.nonCopiato, 3000); } })), esito,
     qr,
+    bloccoCondividi(casa),
     el("h3", { class: "sotto-titolo" }, T.link.testiTitolo),
     bloccoTesto(T.link.primaRisposta, testoPrimaRisposta({ casa, link })),
     bloccoTesto(T.link.social, testoSocial({ casa, link }), casa.classeEnergetica ? null : T.link.manca)); // l'avviso sta sopra il testo e il pulsante Copia

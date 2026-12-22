@@ -16,6 +16,7 @@ export const T = {
     whatsapp: "Se invii il messaggio con WhatsApp, nome e telefono passano da WhatsApp (Meta).", // 7
     documenti: "L'app non raccoglie documenti. Eventuali documenti li chiede il consulente fuori dall'app.", // 8
     discriminazioni: "Non fare né scrivere distinzioni su nazionalità, religione, origine, stato civile, figli, salute, orientamento sessuale, opinioni, sindacato, età. Possono essere discriminazioni vietate dalla legge.", // 14
+    anteprimaSocial: "Nome, descrizione e foto si vedono nell'anteprima quando condividi il link, anche sui social: non mettere dati personali (nomi, telefoni, indirizzi esatti, persone nelle foto).", // proposta del legale 2026-12-22
     scarto: "Il messaggio resta neutro: non indicare motivi.", // 16
     compenso: "Il patto sul compenso a carico di entrambe le parti va scritto nella proposta o nell'incarico.", // 17
     iva: "Regime e aliquota vanno confermati con il tuo commercialista.", // 18
@@ -149,6 +150,8 @@ export const T = {
     etichetta: "Link per i candidati. Mandalo a chi cerca casa.", copia: "Copia il link", copiato: "Copiato.", nonCopiato: "Non riesco a copiare. Seleziona il testo e copialo a mano.",
     qrAlt: "Codice QR con il link per i candidati", testiTitolo: "Testi pronti da copiare",
     primaRisposta: "Prima risposta a chi chiede informazioni", social: "Testo per i social", copiaTesto: "Copia il testo",
+    condividi: "Condividi", whatsapp: "Condividi su WhatsApp", facebook: "Condividi su Facebook", altro: "Condividi con un'altra app", copiaCondivisione: "Copia il link",
+    aiutoSocial: "Instagram non accetta link nei post. Dal telefono premi «Condividi con un'altra app» e scegli Instagram per una storia. Oppure metti il link nel tuo profilo.",
     spento: "Il link è spento: la casa non riceve più richieste.",
     manca: "Scrivi la classe energetica (la lettera del certificato APE): negli annunci è obbligatoria.", // D.Lgs. 192/2005 art. 6 c. 8
   },

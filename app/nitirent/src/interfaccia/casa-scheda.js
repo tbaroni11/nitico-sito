@@ -136,7 +136,7 @@ export async function schermata(ctx) {
       figli: casa ? [pulsante(T.candidati.titolo + " " + T.candidati.titoloEm, { tipo: "sec", href: `#/casa/${casa.id}/candidati`, classe: "in-apertura" })] : [] }),
     el("main", { class: "col larga" }, el("div", { class: "due" },
       el("div", {},
-        sezione(1, K.s1, f.nome, f.descrizione, f.classe, el("div", { class: "gruppo" }, el("span", { class: "etichetta" }, K.foto), fotoBox, el("label", { class: "sec file-btn" }, scegli, K.aggiungiFoto), fotoMsg)),
+        sezione(1, K.s1, messaggio("avv", T.avvisi.anteprimaSocial), f.nome, f.descrizione, f.classe, el("div", { class: "gruppo" }, el("span", { class: "etichetta" }, K.foto), fotoBox, el("label", { class: "sec file-btn" }, scegli, K.aggiungiFoto), fotoMsg)),
         sezione(2, K.s2, el("p", { class: "aiuto" }, K.predefiniti), f.canone, f.cauzione, f.contratto, contrattoAvviso, f.utenze, f.conguaglio, f.commissione, f.iva, f.reddito, f.persone, f.animali, f.fumo, f.racconto, f.condizioni),
         link, conserva),
       el("aside", { class: "lato" }, sezione(null, K.costiTitolo, anteprima)) /* senza numero: sta accanto a 01 (C22) */),
